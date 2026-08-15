@@ -17,8 +17,6 @@ I build clean, fast, and secure web and mobile applications. Passionate about th
 ### 📁 What I'm Building Right Now
 
 * 🔐 **BitLock** – An open-source, zero-knowledge password and crypto seed vault using client-side AES-256-GCM encryption.
-* ⚡ **Stride** – A high-performance project designed to streamline workflows and boost productivity.
-* 🔮 **Tensor** – Leading a core developer team focused on building robust tools and shipping solid projects.
 
 ---
 
