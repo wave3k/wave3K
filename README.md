@@ -10,7 +10,7 @@ I build clean, fast, and secure web and mobile applications. Passionate about th
 * **Front-end:** Vue.js, JavaScript, HTML5, CSS3
 * **Back-end & Databases:** Node.js, Turso, SQLite, PostgreSQL
 * **Tools & Deployment:** Git, Vercel
-* **Automation & AI:** Discord.js, TensorFlow.js (tfjs)
+* **Automation & AI:** Discord.js, TensorFlow.js (tfjs), Opencode , Claude Code
 
 ---
 
@@ -32,7 +32,7 @@ I build clean, fast, and secure web and mobile applications. Passionate about th
 
 * **X (Twitter):** [@wave13k](https://x.com/wave13k)
 * **Discord:** `wave_3k`
-* **Email:** [enzoizinga23@gmail.com](mailto:enzoizinga23@gmail.com)
+* **Email:** [enzodev@hqmerchant.xyz](mailto:enzodev@hqmerchant.xyz)
 
 ---
 <p align="center"><i>"Enzo Dev"</i></p>
