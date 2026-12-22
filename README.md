@@ -1,4 +1,4 @@
-# Enzo Dev
+# 👋 Enzo Dev
 
 Full-stack developer. I build web, desktop and local-first software at **Caelion**.
 
@@ -8,11 +8,11 @@ I like local-first software, client-side encryption, quiet interfaces, and tools
 
 | Project | What it is |
 | --- | --- |
-| [MerchantHQ](https://hqmerchant.xyz) | Point-of-sale, stock and customers for physical shops — even without Internet. First product of Caelion. |
-| [Hush](https://hush.teroryx.fyi) | Self-hosted secrets vault for humans and AI agents. |
-| **Pythagore** | Mental math game for iOS and Android: adaptive practice, lessons from CP to 2de, daily challenges, offline play. Expo, React Native, TypeScript, Supabase. |
-| [Écho](https://github.com/wave3k/echo-player) | Local music player for Linux and Windows. Tauri 2 + Rust; no ads, no account, no network. |
-| [Plume](https://github.com/wave3k/open-library) | Write and read books on the web. Next.js, Cloudflare Workers, D1 and R2. |
+| 🧾 [MerchantHQ](https://hqmerchant.xyz) | Point-of-sale, stock and customers for physical shops — even without Internet. First product of Caelion. |
+| 🔐 [Hush](https://hush.teroryx.fyi) | Self-hosted secrets vault for humans and AI agents. |
+| 🧮 **Pythagore** | Mental math game for iOS and Android: adaptive practice, lessons from CP to 2de, daily challenges, offline play. Expo, React Native, TypeScript, Supabase. |
+| 🎵 [Écho](https://github.com/wave3k/echo-player) | Local music player for Linux and Windows. Tauri 2 + Rust; no ads, no account, no network. |
+| 📚 [Plume](https://github.com/wave3k/open-library) | Write and read books on the web. Next.js, Cloudflare Workers, D1 and R2. |
 
 ## Stack
 
